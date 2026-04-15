@@ -1,13 +1,13 @@
-# Hyperdrive Agent
+# Brett Adcock Agent Challenge
 
-A fast computer-use agent built for Brett Adcock's agent challenge.
+A CDP-based computer-use agent built for Brett Adcock's agent challenge.
 
 It ships in two modes:
 
 - `npm run no-ai`: runs the deterministic precompiled solver and typically finishes in under 3 seconds
 - `npm run ai-nocheat`: generates a fresh solution at runtime using a model with CDP tool access
 
-This repo is the cleaned-up public version of the project I originally submitted to the challenge.
+This repo contains the exact project structure I used for the challenge, cleaned up for public release.
 
 ## What It Does
 
@@ -84,7 +84,3 @@ npm run ai-nocheat
 - this is a small CLI project, not a framework
 - the deterministic path exists as a reproducible baseline
 - the AI path is included because the interesting part of the challenge was generating a fresh browser strategy on demand
-
-## Resume-Safe One-Liner
-
-Built a CDP-based computer-use agent that completed Brett Adcock's agent challenge in under 3 seconds with a deterministic solver, plus an on-demand AI mode that generates fresh browser actions at runtime.
