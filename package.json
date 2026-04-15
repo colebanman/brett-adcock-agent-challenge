@@ -1,0 +1,35 @@
+{
+  "name": "hyperdrive-agent",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Fast CDP-based computer-use agent for Brett Adcock's agent challenge",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "ai-nocheat": "tsx src/index.ts",
+    "no-ai": "tsx scripts/hyperdrive-inject.ts"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ai": "^6.0.68",
+    "chrome-launcher": "^1.1.2",
+    "chrome-remote-interface": "^0.33.0",
+    "dotenv": "^16.4.5",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  },
+  "keywords": [
+    "computer-use",
+    "agent",
+    "cdp",
+    "chrome-devtools-protocol",
+    "browser-automation"
+  ],
+  "license": "MIT"
+}
